@@ -1,0 +1,1 @@
+See: https://www.palemoon.org/faq.shtml
