@@ -40,7 +40,7 @@ networkmanager (optional) – Location detection via available WiFi networks.
 ### Installing the dependencies:
 ```
 pacman -Syu --needed base-devel zip unzip freetype2 fontconfig pkg-config \
-    gtk2 dbus-glib iw libidl2 python2 mercurial alsa-lib curl libnotify libxt \
+    gtk2 dbus-glib iw libidl2 python2 git alsa-lib curl libnotify libxt \
     mesa autoconf2.13 yasm wireless_tools gstreamer0.10 \
     gstreamer0.10-base-plugins libpulse
 ```
